@@ -1,0 +1,20 @@
+name: NightClean
+version: '${project.version}'
+main: net.nightfox.nightclean.NightCleanPlugin
+api-version: '1.21'
+author: NightFox
+description: Borra los items tirados en el suelo cada cierto tiempo y avisa antes. Quita el lag.
+
+commands:
+  nightclean:
+    description: Comandos de NightClean.
+    aliases: [nclean]
+    usage: /nightclean <now|time|reload>
+
+permissions:
+  nightclean.admin:
+    description: Limpiar ahora y recargar la configuración.
+    default: op
+  nightclean.time:
+    description: Ver cuánto falta para la próxima limpieza.
+    default: true
