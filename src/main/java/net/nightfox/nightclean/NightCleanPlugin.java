@@ -25,7 +25,11 @@ import java.util.Set;
  */
 public final class NightCleanPlugin extends JavaPlugin {
 
-    private static final LegacyComponentSerializer COLORS = LegacyComponentSerializer.legacyAmpersand();
+    private static final LegacyComponentSerializer COLORS = LegacyComponentSerializer.builder()
+            .character('&')
+            .hexCharacter('#')
+            .hexColors()
+            .build();
 
     private BukkitTask task;
     private int interval;
