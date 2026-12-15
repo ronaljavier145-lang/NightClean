@@ -5,11 +5,12 @@ Menos items en el suelo = menos lag.
 
 - Servidor: Paper 26.3 · Java 25 o superior
 - Gratis, hecho por NightFox
+- Mensajes con colores (acepta colores hex `&#RRGGBB`)
 
 ## Instalar
-1. Pon `NightClean-1.0.0.jar` en la carpeta `plugins`.
+1. Pon `NightClean-1.1.0.jar` en la carpeta `plugins`.
 2. Reinicia el servidor.
-3. Edita `plugins/NightClean/config.yml` si quieres cambiar los tiempos o los mensajes.
+3. Edita `plugins/NightClean/config.yml` si quieres cambiar los tiempos, los colores o los mensajes.
 
 ## Comandos
 | Comando | Qué hace | Permiso |
