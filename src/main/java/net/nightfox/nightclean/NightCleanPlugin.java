@@ -19,10 +19,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
-/**
- * NightClean: borra los items tirados en el suelo cada cierto tiempo.
- * Todo corre en el hilo principal, una vez por segundo, y solo toca entidades tipo Item.
- */
+
 public final class NightCleanPlugin extends JavaPlugin {
 
     private static final LegacyComponentSerializer COLORS = LegacyComponentSerializer.builder()
@@ -145,7 +142,6 @@ public final class NightCleanPlugin extends JavaPlugin {
         }
     }
 
-    /** Borra los items del suelo que cumplan las reglas. Devuelve cuántos borró. */
     private int clean() {
         int removed = 0;
         for (World world : Bukkit.getWorlds()) {
