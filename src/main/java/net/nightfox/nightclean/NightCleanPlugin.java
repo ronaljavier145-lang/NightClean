@@ -19,7 +19,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
-
 public final class NightCleanPlugin extends JavaPlugin {
 
     private static final LegacyComponentSerializer COLORS = LegacyComponentSerializer.builder()
@@ -54,7 +53,7 @@ public final class NightCleanPlugin extends JavaPlugin {
         }
     }
 
-    // ---------- Configuración ----------
+    // configuración
 
     private void loadSettings() {
         reloadConfig();
@@ -113,7 +112,7 @@ public final class NightCleanPlugin extends JavaPlugin {
         to.sendMessage(COLORS.deserialize(msg("prefix") + text));
     }
 
-    // ---------- Temporizador ----------
+    // temporizador
 
     private void startTask() {
         if (task != null) {
@@ -166,7 +165,7 @@ public final class NightCleanPlugin extends JavaPlugin {
         return removed;
     }
 
-    // ---------- Comandos ----------
+    // comandos
 
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
